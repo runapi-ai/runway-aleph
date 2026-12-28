@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.3.1](https://github.com/runapi-ai/runway-aleph/releases/tag/v0.3.1) - 2026-12-28
+
+### Fixed
+- Use the shared wait command help instead of removed generation command help for this retired model family.
+  Migration: Query existing task IDs only; do not submit new generation requests.
+
+
 ## [v0.3.0](https://github.com/runapi-ai/runway-aleph/releases/tag/v0.3.0) - 2026-10-15
 
 ### Removed
